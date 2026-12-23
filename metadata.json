@@ -1,0 +1,6 @@
+{
+  "name": "ReqProof AI",
+  "description": "Every Requirement Needs Evidence. Transform vague client project requests into structured, evidence-based draft project briefs using AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

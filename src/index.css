@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #071529;
+  --color-navy-900: #0b1f3a;
+  --color-navy-800: #132d52;
+  --color-navy-700: #1c3d6b;
+  --color-emerald-accent: #079669;
+  --color-emerald-hover: #057a55;
+  --color-surface-canvas: #f3f6f9;
+  --color-ink-primary: #0b1f3a;
+  --color-ink-secondary: #4e5d70;
+  --color-ink-muted: #69788b;
+  --color-hairline: #dce3ec;
+
+  --color-cat-confirmed: #079669;
+  --color-cat-ambiguous: #d97706;
+  --color-cat-missing: #dc2626;
+  --color-cat-assumption: #2563eb;
+  --color-cat-question: #7c3aed;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-surface-canvas);
+    color: var(--color-ink-primary);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    outline-color: #079669;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
